@@ -5,6 +5,15 @@
   --forgd-navy: #07152A;
   --forgd-white: #FFFFFF;
   --forgd-slate: #E6E9EF;
+  --forgd-orange: #D97757;
+
+  /* Brand Emphasis (orange) — lead-the-eye color: eyebrows, CTAs, active states, key highlights. */
+  --forgd-orange-light: #E89578;
+  --forgd-orange-dim: #A85A3F;
+  --forgd-orange-bg: rgba(217, 119, 87, 0.10);
+  --forgd-orange-bg-strong: rgba(217, 119, 87, 0.18);
+  --forgd-orange-glow: rgba(217, 119, 87, 0.06);
+  --border-orange: rgba(217, 119, 87, 0.4);
 
   /* Background scale (navy depth) */
   --bg-deep: #040C18;
@@ -14,16 +23,17 @@
   --bg-elevated: #142E4D;
 
   /* Accent system */
-  --gold-primary: #A0B4C8;
-  --gold-light: #D0DCE8;
-  --gold-dim: #506880;
-  --gold-glow: rgba(160, 180, 200, 0.06);
-  --gold-glow-strong: rgba(160, 180, 200, 0.12);
+  --accent-primary: #A0B4C8;
+  --accent-primary-light: #D0DCE8;
+  --accent-primary-dim: #506880;
+  --accent-primary-glow: rgba(160, 180, 200, 0.06);
+  --accent-primary-glow-strong: rgba(160, 180, 200, 0.12);
 
   /* Text */
   --text-primary: #F0F4F8;
   --text-secondary: #8899AA;
   --text-dim: #4A6078;
+  --text-body-print: #333B4A;  /* body text for print/document formats (docx) */
 
   /* Functional accents */
   --accent-green: #5A9E6F;
@@ -32,6 +42,38 @@
   --accent-red-bg: rgba(184, 92, 92, 0.06);
   --accent-blue: #5A7EC7;
   --accent-blue-bg: rgba(90, 126, 199, 0.06);
+
+  /* Category palette — warm muted accents for grouped/differentiated content */
+  --cat-terracotta: #C75B3A;
+  --cat-sage: #6B8A7A;
+  --cat-steel: #4A7AB5;
+  --cat-brown: #8B6F47;
+  --cat-moss: #5B9A6F;
+
+  /* Category backgrounds (15% opacity — icon circles, large fills) */
+  --cat-terracotta-bg: rgba(199, 91, 58, 0.15);
+  --cat-sage-bg: rgba(107, 138, 122, 0.15);
+  --cat-steel-bg: rgba(74, 122, 181, 0.15);
+  --cat-brown-bg: rgba(139, 111, 71, 0.15);
+  --cat-moss-bg: rgba(91, 154, 111, 0.15);
+
+  /* Category subtle fills (12% opacity — small elements, bullets) */
+  --cat-terracotta-subtle: rgba(199, 91, 58, 0.12);
+  --cat-sage-subtle: rgba(107, 138, 122, 0.12);
+  --cat-steel-subtle: rgba(74, 122, 181, 0.12);
+  --cat-brown-subtle: rgba(139, 111, 71, 0.12);
+  --cat-moss-subtle: rgba(91, 154, 111, 0.12);
+
+  /* Component tokens (accent cards, flow rows, comparison panels) */
+  --comp-card-border: 3px;
+  --comp-pill-bg: rgba(255, 255, 255, 0.06);
+  --comp-pill-radius: 6px;
+  --comp-badge-radius: 6px;
+  --comp-tag-bg: rgba(255, 255, 255, 0.05);
+  --comp-tag-radius: 10px;
+  --comp-arrow-color: #8899AA;
+  --comp-progress-bg: rgba(255, 255, 255, 0.03);
+  --comp-progress-border: rgba(255, 255, 255, 0.06);
 
   /* Borders */
   --border-subtle: rgba(160, 180, 200, 0.06);
@@ -46,4 +88,8 @@
   --shadow-elevated: 0 8px 32px rgba(0, 0, 0, 0.5);
   --transition-smooth: 0.25s ease;
   --transition-snap: 0.15s ease;
+
+  /* Font stacks (use these in generated HTML, not bare font names) */
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  --font-mono: 'Roboto Mono', 'SF Mono', 'Fira Code', Consolas, monospace;
 }
